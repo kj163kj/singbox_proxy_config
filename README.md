@@ -45,6 +45,8 @@ chain/
 
 ## 🚀 使用说明
 
+在规则模式下，命中 [Spotify 规则集](https://raw.githubusercontent.com/SagerNet/sing-geosite/refs/heads/rule-set/geosite-spotify.srs) 的流量可通过 `🎵 Spotify` 策略组单独选择出口。普通模板默认使用 `🚀 节点选择`，链式模板默认使用 `🚀 落地节点`。
+
 建议搭配 [Sub-Store 脚本](https://github.com/xream/scripts) 使用，实现订阅转换、节点筛选及策略组填充。
 
 - [使用 Sub-Store 动态生成 sing-box 配置](https://www.tsy.ink/archives/2025/08/?p=101)
