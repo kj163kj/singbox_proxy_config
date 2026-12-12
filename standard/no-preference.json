@@ -144,6 +144,19 @@
     },
     {
       "type": "selector",
+      "tag": "🎵 Spotify",
+      "interrupt_exist_connections": true,
+      "outbounds": [
+        "🚀 节点选择",
+        "🇭🇰 香港",
+        "🇹🇼 台湾",
+        "🇸🇬 新加坡",
+        "🇯🇵 日本",
+        "🇺🇸 美国"
+      ]
+    },
+    {
+      "type": "selector",
       "tag": "🎥 bilibili",
       "interrupt_exist_connections": true,
       "outbounds": [
@@ -364,6 +377,13 @@
       {
         "action": "route",
         "rule_set": [
+          "Spotify"
+        ],
+        "outbound": "🎵 Spotify"
+      },
+      {
+        "action": "route",
+        "rule_set": [
           "Disney"
         ],
         "outbound": "📹 Disney+"
@@ -530,6 +550,15 @@
         "tag": "Disney",
         "type": "remote",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/refs/heads/rule-set/geosite-disney.srs",
+        "format": "binary",
+        "http_client": {
+          "detour": "🚀 节点选择"
+        }
+      },
+      {
+        "tag": "Spotify",
+        "type": "remote",
+        "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/refs/heads/rule-set/geosite-spotify.srs",
         "format": "binary",
         "http_client": {
           "detour": "🚀 节点选择"
